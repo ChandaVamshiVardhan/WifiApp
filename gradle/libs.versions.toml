@@ -1,5 +1,9 @@
 [versions]
+<<<<<<< HEAD
+agp = "8.8.1"
+=======
 agp = "8.7.3"
+>>>>>>> 2e3a8af69f24b9a3cfa3c3c5c93e989f90230569
 kotlin = "2.0.0"
 coreKtx = "1.15.0"
 junit = "4.13.2"
